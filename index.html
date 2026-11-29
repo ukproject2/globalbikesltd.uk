@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Motorcycle hire, finance and accident assistance from Global Bikes Limited.">
+<title>Global Bikes Limited | Motorcycle Rental &amp; Accident Assistance</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body><div style="text-align:center;padding:.5rem;background:#182238;color:white">Design preview · Bookings and subscriptions are disabled.</div>
+<header id="home">
+  <div class="wrap navigation">
+    <a href="#home"><img class="logo" src="./global-bikes-logo.png" width="720" height="130" alt="Global Bikes Limited"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main navigation"><a class="active" href="#home">Home</a><a href="#hire">Bike Hire</a><a href="#fleet">Our Fleet</a><a href="#finance">Finance</a><a href="#support">Accident Support</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="button" href="#enquiry" data-hire="Accident Support"><span class="action-icon" data-motion="ring" aria-hidden="true">☎</span> &nbsp; Claim Support</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-content">
+      <p class="eyebrow">Motorcycle Rental &amp; Accident Assistance</p>
+      <h1>Ride with<br>Confidence</h1>
+      <p>Flexible motorcycle rentals, full maintenance, insurance options, MOT testing and complete accident support — all in one place with Global Bikes Limited.</p>
+      <div class="actions"><a class="button" href="#fleet"><span class="action-icon" data-motion="calendar" aria-hidden="true">▦</span> &nbsp; Book a Bike Now</a><a class="button outline" href="#support"><span class="slide-arrow" aria-hidden="true">➜</span> &nbsp; Accident Support</a></div>
+    </div>
+  </section>
+  <section class="wrap service-band service-cards" aria-label="Services">
+    <div class="tile"><img data-motion="wrench" src="./service-0.webp" alt=""><p><strong>On-Site Maintenance</strong>Doorstep service, anywhere in the city</p></div>
+    <div class="tile"><img data-motion="repair" src="./service-1.webp" alt=""><p><strong>Bike Repairing</strong>Affordable and reliable repairs</p></div>
+    <div class="tile"><img data-motion="check" src="./service-2.webp" alt=""><p><strong>MOT Testing</strong>Certified, quick and hassle-free</p></div>
+    <div class="tile"><img data-motion="ring" src="./service-3.webp" alt=""><p><strong>24/7 Support</strong>Round-the-clock assistance.</p></div>
+  </section>
+  <section class="wrap fleet" id="fleet">
+    <p class="eyebrow ruled">Our Fleet</p><h2>Renting a Bike</h2>
+    <p>Choose from our modern and well-maintained range of scooters and motorbikes, perfect for commuting or delivery work.</p>
+    <div class="fleet-grid" id="fleet-grid"></div>
+    <button class="button outline" id="more-fleet" aria-expanded="false" aria-controls="fleet-details"><span>View More Fleet</span><span class="slide-arrow fleet-toggle-arrow" aria-hidden="true">➜</span></button>
+    <section id="fleet-details" aria-labelledby="more-fleet-title" tabindex="-1" hidden>
+      <div class="fleet-grid" id="extended-fleet-grid"></div>
+      <h3 id="more-fleet-title">Explore More Bike Types</h3>
+      <p>Example bikes and indicative UK weekly rates. Enquire for a confirmed price and availability.</p>
+    </section>
+  </section>
+  <section class="how">
+    <div class="wrap"><h2 class="ruled">How It Works</h2><p>Renting a motorbike is quick and simple. Get on the road in just four easy steps.</p>
+    <ol class="step-grid">
+      <li><div class="step-card"><button class="step-title" type="button" aria-expanded="false" aria-controls="step-01">Select Place &amp; Date</button><div class="step-curtain" id="step-01"><img class="step-icon" data-motion="calendar" src="./step-0.webp" alt=""><div><small>01</small><strong aria-hidden="true">Select Place &amp; Date</strong><p>Choose your pick-up location and rental dates.</p></div></div></div></li>
+      <li><div class="step-card"><button class="step-title" type="button" aria-expanded="false" aria-controls="step-02">Choose Your Bike</button><div class="step-curtain" id="step-02"><img class="step-icon" data-motion="ride" src="./step-1.webp" alt=""><div><small>02</small><strong aria-hidden="true">Choose Your Bike</strong><p>Pick from our range of reliable motorcycles.</p></div></div></div></li>
+      <li><div class="step-card"><button class="step-title" type="button" aria-expanded="false" aria-controls="step-03">Payment &amp; Receive</button><div class="step-curtain" id="step-03"><img class="step-icon" data-motion="pay" src="./step-2.webp" alt=""><div><small>03</small><strong aria-hidden="true">Payment &amp; Receive</strong><p>Pay securely and receive your booking confirmation.</p></div></div></div></li>
+      <li><div class="step-card"><button class="step-title" type="button" aria-expanded="false" aria-controls="step-04">Enjoy Your Ride</button><div class="step-curtain" id="step-04"><img class="step-icon" data-motion="ride" src="./step-3.webp" alt=""><div><small>04</small><strong aria-hidden="true">Enjoy Your Ride</strong><p>Collect your bike and ride with confidence.</p></div></div></div></li>
+    </ol></div>
+  </section>
+  <div class="wrap lower-grid enquiry-layout">
+    <section class="panel" id="enquiry">
+      <h2>Claim / Enquiry Form</h2><p>Get in touch with our team for bike hire, finance or accident support.</p>
+      <form id="enquiry-form">
+        <div class="form-grid">
+          <input disabled name="Full name" aria-label="Full name" placeholder="♟ Full Name *" autocomplete="name" required>
+          <input disabled name="Phone number" aria-label="Phone number" placeholder="☎ Phone Number *" type="tel" autocomplete="tel" required>
+          <input disabled name="Email address" aria-label="Email address" placeholder="✉ Email Address *" type="email" autocomplete="email" required>
+          <label>Preferred Language *<select disabled name="Preferred language"><option>English</option><option>Other</option></select></label>
+          <label>Vehicle Type *<select disabled name="Vehicle type"><option>Motorbike</option><option>Scooter</option></select></label>
+          <label>Hire Type *<select disabled name="Hire type"><option>Rental</option><option>Finance</option><option>Accident Support</option></select></label>
+          <label>Licensing Authority *<select disabled name="Licensing authority"><option>DVLA</option><option>Other</option></select></label>
+          <label>Referral / How did you hear about us? *<select disabled name="Referral"><option>Online Search</option><option>Social Media</option><option>Recommendation</option><option>Other</option></select></label>
+        </div>
+        <p id="selection" hidden></p>
+        <div class="consent"><input disabled type="checkbox" id="consent" required><label for="consent">I agree to be contacted regarding my enquiry and accept the</label> <span><a href="#privacy" data-policy="Privacy Policy">Privacy Policy</a>.</span></div>
+        <button class="button" type="button" disabled><span class="slide-arrow" aria-hidden="true">➤</span> &nbsp; Submit Enquiry</button>
+        <p class="form-status" id="enquiry-status" role="status" hidden></p>
+      </form>
+    </section>
+    <section id="hire"><h2 class="section-title">Our Rental Options</h2><p class="subheading">Flexible rental solutions to suit your needs.</p>
+      <div class="tile-grid">
+        <a class="tile" href="#enquiry" data-bike="110 Motorbike Rental" data-hire="Rental"><img src="./rental-110-full.jpg" alt=""><span><strong>110 Motorbike Rental</strong>A cost-effective and economical option for daily commuting.</span></a>
+        <a class="tile" href="#enquiry" data-bike="125 Motorbike Rental" data-hire="Rental"><img src="./rental-125-full.jpg" alt=""><span><strong>125 Motorbike Rental</strong>More power, comfort and better fuel economy.</span></a>
+        <a class="tile" id="finance" href="#enquiry" data-hire="Finance"><img src="./rental-2.webp" alt=""><span><strong>Finance</strong>Spread the cost with flexible monthly payment plans.</span></a>
+      </div>
+    </section>
+    <section id="support"><h2 class="section-title">Accident Assistance</h2><p class="subheading">Had an accident? We’re here to get you moving again quickly.</p>
+      <div class="tile-grid">
+        <a class="tile" href="#enquiry" data-hire="Accident Support" data-bike="Replacement Bike Delivery"><img data-motion="delivery" src="./assist-0.webp" alt=""><span><strong>Replacement Bike Delivery</strong>Stay on the road with a same-day replacement bike.</span></a>
+        <a class="tile" href="#enquiry" data-hire="Accident Support" data-bike="Local Repair Support"><img data-motion="wrench" src="./assist-1.webp" alt=""><span><strong>Local Repair Support</strong>Quality repairs through trusted local workshops.</span></a>
+        <a class="tile" href="#enquiry" data-hire="Accident Support" data-bike="Specialist Legal Support">
+          <svg class="balance-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 7v25m-6 0h12M9 12l11-3 11 3M9 12v5m22-5v5"/>
+            <g class="balance-pan"><path d="m9 15-4 8m4-8 4 8"/><path d="M4.5 23h9a4.5 4.5 0 0 1-9 0Z" fill="currentColor"/></g>
+            <g class="balance-pan"><path d="m31 15-4 8m4-8 4 8"/><path d="M26.5 23h9a4.5 4.5 0 0 1-9 0Z" fill="currentColor"/></g>
+          </svg>
+          <span><strong>Specialist Legal Support</strong>Guidance and support through the claims process.</span>
+        </a>
+      </div>
+    </section>
+  </div>
+  <div class="feature-band"><div class="wrap service-band" aria-label="Rental benefits">
+    <div><span class="feature-icon" aria-hidden="true"><svg data-motion="wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 20 6.5v5.1c0 4-2.8 7-8 8.9-5.2-1.9-8-4.9-8-8.9V6.5z"/><path d="m8.5 12 2.3 2.3 4.7-4.7"/></svg></span><p><strong>Fully Maintained Fleet</strong>Safe, reliable and road-ready bikes.</p></div>
+    <div><span class="feature-icon" aria-hidden="true"><svg data-motion="calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.5 12 2.3 2.3 4.7-4.7"/></svg></span><p><strong>Flexible Rental Terms</strong>Short and long-term options.</p></div>
+    <div><span class="feature-icon" aria-hidden="true"><svg data-motion="shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 20 6.5v5.1c0 4-2.8 7-8 8.9-5.2-1.9-8-4.9-8-8.9V6.5z"/><path d="m8.5 12 2.3 2.3 4.7-4.7"/></svg></span><p><strong>Insurance Options</strong>Comprehensive cover available.</p></div>
+    <div><span class="feature-icon" aria-hidden="true"><svg data-motion="ring" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3 1.7"/></svg></span><p><strong>24/7 Accident Support</strong>Always here when you need us.</p></div>
+  </div></div>
+  <div class="wrap lower-grid bottom-grid">
+    <section><h2 class="section-title">Customer Reviews</h2><p class="subheading">See what our customers say about our rental and support services.</p>
+      <div class="tile-grid reviews">
+        <blockquote class="tile"><span aria-label="5 stars">★★★★★</span>“Great service and very professional team. The bike was in excellent condition.”<cite>– Sample Review</cite></blockquote>
+        <blockquote class="tile"><span aria-label="5 stars">★★★★★</span>“Quick and helpful accident support. They arranged a replacement bike the same day.”<cite>– Sample Review</cite></blockquote>
+        <blockquote class="tile"><span aria-label="5 stars">★★★★★</span>“Easy booking process and friendly staff. Highly recommended.”<cite>– Sample Review</cite></blockquote>
+      </div>
+    </section>
+    <section class="panel newsletter">
+      <div><span class="mail-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="65%" height="65%" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><div><h2>Stay Updated</h2><p>Subscribe to our newsletter for fleet updates,<br> special offers and important news.</p></div></div>
+      <form id="newsletter"><input disabled name="Email address" type="email" aria-label="Newsletter email address" placeholder="Enter your email address" required><button type="button" disabled class="button">Subscribe &nbsp; <span class="slide-arrow" aria-hidden="true">➜</span></button></form>
+      <p class="form-status" id="newsletter-status" role="status" hidden></p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <section id="about"><a href="#home"><img class="logo" src="./global-bikes-logo.png" width="720" height="130" alt="Global Bikes Limited"></a><p>Motorcycle rental, finance and accident assistance across the UK. Reliable bikes, expert support and a service you can trust.</p><div class="socials" aria-label="Social profiles"></div></section>
+    <section><h2>Quick Links</h2><a href="#home">Home</a><a href="#hire">Bike Hire</a><a href="#fleet">Our Fleet</a><a href="#finance">Finance</a><a href="#support">Accident Support</a></section>
+    <section><h2>Company</h2><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#terms" data-policy="Terms &amp; Conditions">Terms &amp; Conditions</a><a href="#privacy" data-policy="Privacy Policy">Privacy Policy</a><a href="#cookies" data-policy="Cookie Policy">Cookie Policy</a></section>
+    <section id="contact"><h2>Contact Us</h2><p data-contact="address"><span class="action-icon" data-motion="location" aria-hidden="true">♦</span> <span class="contact-value">London, United Kingdom</span></p><a href="tel:+442000000000" data-contact="phone"><span class="action-icon" data-motion="ring" aria-hidden="true">☎</span> <span class="contact-value">+44 20 0000 0000</span></a><a href="mailto:info@globalbikesltd.co.uk" data-contact="email"><span class="action-icon" data-motion="mail" aria-hidden="true">✉</span> <span class="contact-value">info@globalbikesltd.co.uk</span></a><p data-contact="hours"><span class="action-icon" data-motion="clock" aria-hidden="true">◷</span> <span class="contact-value">Mon – Sun: 24/7 Support</span></p></section>
+  </div>
+</footer>
+<a class="whatsapp-float" href="#contact" aria-label="WhatsApp contact details">
+  <svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><path d="M7.1 23.8 5.7 28l4.7-1.3a11.8 11.8 0 1 0-3.3-2.9Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path fill="currentColor" d="M12 9.5h-1c-.7 0-1.6.9-1.6 2.4 0 3.4 4.6 8.2 8.3 9.5 2 .7 3.4.2 4-.6.5-.6.8-1.7.5-2l-3.5-1.7c-.3-.1-.5 0-.7.3l-1 1.2c-.2.2-.5.1-.8 0-1.9-.9-3.1-2-4-3.7-.1-.2-.2-.5 0-.7l.8-.9c.2-.2.3-.5.2-.8l-1-2.6c-.1-.3-.1-.4-.2-.4Z"/></svg>
+</a>
+<dialog><form method="dialog"><button class="button" aria-label="Close">×</button></form><h2></h2><p></p></dialog>
+</body>
+</html>
